@@ -2,6 +2,19 @@
 
 Elke versie van de [LRD](LRD-AISO26009-lesdagen.html), met de besluiten die erbij horen ([ADR's](docs/adr/README.md)). Nieuwste versie bovenaan. Het versienummer in de kop van de LRD is gelijk aan de bovenste regel hier.
 
+## 0.56 — 2026-12-09
+
+**Gewijzigd**
+- De PDF van het casusdeck is A4 liggend: elke dia vult het hele vel, zonder marge. Op het scherm blijft de dia 16:9.
+  De letter schaalt mee met de breedte, dus een dia die op het scherm past, past ook op papier (ADR-070).
+- In de PDF vult de risicotabel op dia 9 de hele hoogte.
+- De schrijflijnen op de vragenkaart zijn een tegel die zich herhaalt. Met het herhalende kleurverloop ontbraken in
+  de PDF lijnen.
+- NFR-10 en stap 7 van het voordoen in het draaiboek noemen A4 liggend. ADR-035 is deels vervangen.
+
+Nog niet gedaan: de PDF is alleen in Chrome getest. Een deck dat een deelnemer al heeft ingevuld, houdt de oude
+printregels. De artifact staat nog op 0.53.
+
 ## 0.55 — 2026-11-24
 
 **Gewijzigd**

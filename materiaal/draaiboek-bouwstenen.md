@@ -458,7 +458,7 @@ Doe het hele rondje één keer op het scherm, met Voorbeeld BV of je eigen casus
 4. **Het hele bestand terug.** De AI geeft het bestand terug als download of als één codeblok. Een download sla je op. Een codeblok kopieer je naar een teksteditor in platte tekst, zoals Kladblok of TextEdit (Opmaak > Maak platte tekst). Sla het op met `.html` aan het eind.
 5. **Controleer de laatste regel.** Open het bestand in de browser. Onderaan moet "— einde casusdeck —" staan. Staat die er niet, dan is het bestand afgekapt. Vraag dan: "Geef het hele bestand terug, zonder iets weg te laten." Laat zien dat dit kan gebeuren, en hoe makkelijk het te herstellen is.
 6. **Kijk de dia's na.** Een te volle dia krijgt op het scherm een rode rand. Maak de tekst dan korter. Maak de letter niet kleiner.
-7. **PDF maken.** Klik op **Download als PDF** en kies in het printvenster **Opslaan als PDF**. Je krijgt tien dia's in 16:9, één per pagina.
+7. **PDF maken.** Klik op **Download als PDF** en kies in het printvenster **Opslaan als PDF**. Je krijgt tien dia's op A4 liggend, één per pagina.
 8. **Bewaar elke versie.** Sla elke nieuwe versie op met de datum in de naam, en bewaar de vorige. Dan kun je terug als de AI iets kapotmaakt.
 
 ### 15:30–15:50 · Zelf doen (20 minuten)

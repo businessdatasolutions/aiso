@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Aanvaard |
+| **Status** | Deels vervangen door [ADR-070](ADR-070-casusdeck-pdf-op-a4.md): de PDF is A4 liggend, op het scherm blijft de dia 16:9 |
 | **Datum** | 2026-11-08 |
 | **Besloten door** | Witek ten Hove (trainer en ontwerper) |
 | **Document** | [LRD AISO26009 Lesdagen](../../LRD-AISO26009-lesdagen.html) |

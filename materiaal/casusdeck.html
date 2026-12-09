@@ -131,7 +131,7 @@ table { border-collapse: collapse; width: 100%; }
 .melding span { display: block; }
 .einde { text-align: center; font-size: 13px; color: var(--kleur-zacht); padding: 8px 16px 40px; }
 
-/* ---------- De dia: 16:9, alles schaalt mee met de breedte ---------- */
+/* ---------- De dia op het scherm: 16:9, alles schaalt mee met de breedte ---------- */
 .deck { display: grid; gap: 28px; max-width: 1400px; margin: 0 auto; padding: 20px 16px 12px; }
 .dia {
   position: relative; container-type: inline-size; aspect-ratio: 16 / 9;
@@ -174,13 +174,13 @@ table { border-collapse: collapse; width: 100%; }
 .k2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5em; }
 .k4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7em; }
 
-/* Schrijflijnen in lege vakken, voor de geprinte vragenkaart */
+/* Schrijflijnen in lege vakken, voor de geprinte vragenkaart.
+   Eén tegel met één lijn die zich herhaalt: een herhalend verloop verliest in de PDF soms lijnen. */
 .schrijf { flex: 1; }
 .schrijf p:has(> .invul) {
   flex: 1; min-height: 4.2em; line-height: 2.1em;
-  background-image: repeating-linear-gradient(to bottom,
-    transparent 0, transparent calc(2.1em - 1px),
-    var(--kleur-lijn) calc(2.1em - 1px), var(--kleur-lijn) 2.1em);
+  background-image: linear-gradient(to bottom, transparent calc(100% - 1px), var(--kleur-lijn) calc(100% - 1px));
+  background-size: 100% 2.1em;
 }
 
 /* Lijst met label en tekst onder elkaar of naast elkaar */
@@ -306,19 +306,23 @@ table { border-collapse: collapse; width: 100%; }
   .vragen, .k4, .k2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* ---------- Print en PDF: één dia per pagina, 16:9 liggend, zonder marge ---------- */
-@page { size: 13.333in 7.5in; margin: 0; }
+/* ---------- Print en PDF: één dia per pagina, A4 liggend, zonder marge ----------
+   Op het scherm is een dia 16:9. In de PDF vult hij het hele A4-vel.
+   De letter schaalt mee met de breedte, dus de regels lopen net als op het scherm.
+   Het vel is naar verhouding hoger: past een dia op het scherm, dan past hij ook op papier. */
+@page { size: A4 landscape; margin: 0; }
 @media print {
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   html, body { margin: 0; padding: 0; background: var(--kleur-dia); }
   .scherm { display: none !important; }
   .deck { display: block; max-width: none; margin: 0; padding: 0; }
   .dia {
-    width: 13.333in; height: 7.5in; aspect-ratio: auto;
+    width: 297mm; height: 210mm; aspect-ratio: auto;
     border-radius: 0; box-shadow: none;
     break-inside: avoid; break-after: page; page-break-after: always;
   }
   .dia:last-child { break-after: auto; page-break-after: auto; }
+  .risicotabel { height: 100%; }  /* de rijen vullen het hogere vel */
   .dia.te-vol { outline: none; }
   .dia.te-vol::after { display: none; }
 }

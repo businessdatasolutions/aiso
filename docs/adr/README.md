@@ -38,7 +38,7 @@ Elk ontwerpbesluit over de [LRD](../../LRD-AISO26009-lesdagen.html) staat hier a
 | [ADR-032](ADR-032-eigen-werk-als-invoer.md) | Eigen werk als invoer, apart van de online omgeving, en "Je gebruikt" op de startpagina | Aanvaard | 2026-11-08 |
 | [ADR-033](ADR-033-vier-vragen-als-ruggengraat.md) | De vier vragen als ruggengraat: wicked problems, verkennen en benutten, de vragenkaart | Aanvaard | 2026-11-08 |
 | [ADR-034](ADR-034-bouwstraat-vervalt.md) | De bouwstraat vervalt; de onderdelen van het deck zijn de producten | Deels vervangen door ADR-041 | 2026-11-08 |
-| [ADR-035](ADR-035-casusdeck-als-lokaal-html.md) | Het casusdeck als lokaal HTML-bestand met een PDF-knop | Aanvaard | 2026-11-08 |
+| [ADR-035](ADR-035-casusdeck-als-lokaal-html.md) | Het casusdeck als lokaal HTML-bestand met een PDF-knop | Deels vervangen door ADR-070 | 2026-11-08 |
 | [ADR-036](ADR-036-board-in-de-afsluiting.md) | Het board toetst in de afsluiting, zonder boardmoment en zonder ADR | Aanvaard | 2026-11-08 |
 | [ADR-037](ADR-037-kiss-opschoning-vier-vragen.md) | KISS-opschoning bij de vier vragen | Aanvaard | 2026-11-08 |
 | [ADR-038](ADR-038-skills-per-vraag.md) | Per vraag een vaardigheid, en een AI-skill waar die iets toevoegt | Aanvaard | 2026-11-08 |
@@ -73,6 +73,7 @@ Elk ontwerpbesluit over de [LRD](../../LRD-AISO26009-lesdagen.html) staat hier a
 | [ADR-067](ADR-067-sinds-dag-1-in-de-opening-van-dag-2.md) | De opening van dag 2 vraagt wat ieder met AI deed, en toont het werk van de trainer | Aanvaard | 2026-11-24 |
 | [ADR-068](ADR-068-strip-over-de-lesdagen.md) | Een strip legt vóór dag 1 uit hoe de lesdagen werken | Aanvaard | 2026-11-24 |
 | [ADR-069](ADR-069-strip-in-het-overzicht.md) | Het overzicht van de vier vragen linkt naar de strip | Aanvaard | 2026-11-24 |
+| [ADR-070](ADR-070-casusdeck-pdf-op-a4.md) | De PDF van het casusdeck is A4 liggend, op het scherm blijft de dia 16:9 | Aanvaard | 2026-12-09 |
 
 ## Opbouw van een ADR
 
